@@ -4190,3 +4190,8 @@ color: var(--mainColor);
   color: white;
   -webkit-text-fill-color: white;
 }
+/* search */
+.search_i16Ad0{
+    margin-right: 13px;
+    margin-left: -15px;
+}

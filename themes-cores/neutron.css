@@ -3675,3 +3675,8 @@ div[aria-label=GUILD_SETTINGS] .topPill-3DJJNV .themed-2-lozF.selected-g-kMVV.it
 .modalContentInner__F9ieB ,.sidebar_cR4ic2{
     background-color:var(--backgroundColor)  ;
 }
+/* search */
+.search_i16Ad0{
+    margin-right: 13px;
+    margin-left: -15px;
+}
